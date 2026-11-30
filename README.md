@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm James Osunkiyesi 👋</h1>
-<p align="center"><b>Full-stack &amp; backend software engineer · MSc Computing with Cloud Technologies @ Sheffield Hallam University</b></p>
+<p align="center"><b>Full-stack &amp; software engineer · MSc Computing with Cloud Technologies @ Sheffield Hallam University</b></p>
 
 ## About me
 
